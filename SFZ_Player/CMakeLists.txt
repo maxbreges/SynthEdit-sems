@@ -7,8 +7,6 @@ build_gmpi_plugin(
     HAS_DSP
     SOURCE_FILES
         SFZ_Player.cpp
+	sfizz.hpp
 )
 
-target_include_directories(SFZ_Player PRIVATE
-    "${CMAKE_SOURCE_DIR}/sfizz/src"
-)
