@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PluginList>
+    <Plugin id="My SFZ_Player" name="SFZ_Player" category="Waveform" helpUrl="SampleOscillator2.htm">
+        <Audio>
+            <Pin name="Sample ID" datatype="int"/>
+            <Pin name="Pitch" datatype="float" rate="audio" default="0.5"/>
+            <Pin name="Trigger" datatype="float" rate="audio" default="1"/>
+            <Pin name="Gate" datatype="float" rate="audio" default="1"/>
+            <Pin name="Velocity" datatype="float" rate="audio" default="0.8"/>
+            <Pin name="Quality" datatype="enum" default="8" metadata="None=0,Low (Linear)=2,Mid (Cubic)= 4,High (sinc8)=8"/>
+            <Pin name="Left (mono)" datatype="float" rate="audio" direction="out"/>
+            <Pin name="Right" datatype="float" rate="audio" direction="out"/>
+        </Audio>
+    </Plugin>
+</PluginList>
