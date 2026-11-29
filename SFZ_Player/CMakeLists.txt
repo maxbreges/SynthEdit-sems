@@ -9,3 +9,5 @@ build_gmpi_plugin(
         SFZ_Player.cpp
 )
 
+target_link_libraries(SFZ_Player PRIVATE <sfizz-target>)
+
