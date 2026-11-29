@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" ?>
 <PluginList>
-    <Plugin id="My SFZ_Player" name="SFZ_Player" category="Waveform" helpUrl="SampleOscillator2.htm">
-        <Audio>
-            <Pin name="Sample ID" datatype="int"/>
-            <Pin name="Pitch" datatype="float" rate="audio" default="0.5"/>
-            <Pin name="Trigger" datatype="float" rate="audio" default="1"/>
-            <Pin name="Gate" datatype="float" rate="audio" default="1"/>
-            <Pin name="Velocity" datatype="float" rate="audio" default="0.8"/>
-            <Pin name="Quality" datatype="enum" default="8" metadata="None=0,Low (Linear)=2,Mid (Cubic)= 4,High (sinc8)=8"/>
-            <Pin name="Left (mono)" datatype="float" rate="audio" direction="out"/>
-            <Pin name="Right" datatype="float" rate="audio" direction="out"/>
-        </Audio>
-    </Plugin>
+	<Plugin id="My Sample Player - SFZ" name="Sample Player - SFZ" category="Waveform" >
+		<Audio>
+			<Pin name="Power" datatype="bool" default="1" />
+			<Pin name="MIDI In" datatype="midi" />
+			<Pin name="Filename" datatype="string"  isFilename="true" metadata="sfz" />
+			<Pin name="Voice Count" datatype="int" default="64" />
+			<Pin name="Output L" datatype="float" rate="audio" direction="out" />
+			<Pin name="Output R" datatype="float" rate="audio" direction="out" />
+			<Pin name="Process Mode" datatype="int" private="true" hostConnect="Processor/OfflineRenderMode" />
+			<Pin name="Loaded" datatype="bool" direction="out" />
+		</Audio>
+	</Plugin>
 </PluginList>
