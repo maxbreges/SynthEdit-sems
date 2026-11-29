@@ -42,6 +42,19 @@ jobs:
         run: |
           echo "build-output-dir=${{ github.workspace }}/build" >> "$GITHUB_OUTPUT"
 
+
+          - name: Check out sfizz
+  uses: actions/checkout@v4
+  with:
+    repository: sfztools/sfizz
+    ref: develop
+    path: sfizz
+
+- name: Verify header location
+  shell: pwsh
+  run: Get-ChildItem sfizz -Filter sfizz.hpp -Recurse
+
+
       - name: Configure CMake
         run: >
           cmake -B ${{ steps.strings.outputs.build-output-dir }}
