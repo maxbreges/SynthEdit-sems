@@ -7,6 +7,5 @@ build_gmpi_plugin(
     HAS_DSP
     SOURCE_FILES
         SFZ_Player.cpp
-	sfizz.hpp
 )
 

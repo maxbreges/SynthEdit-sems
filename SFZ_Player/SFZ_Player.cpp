@@ -5,7 +5,7 @@
 #include "mp_sdk_audio.h"
 #include "mp_midi.h"
 #include "unicode_conversion2.h"
-#include "sfizz.hpp"
+#include "..\sfz_src\src\sfizz.hpp"
 
 using namespace gmpi;
 
