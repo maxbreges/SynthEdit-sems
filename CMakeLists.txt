@@ -203,8 +203,6 @@ include(plugin_helper.cmake)
 #add_subdirectory (onStringChangePulse)
 #add_subdirectory (PulsesOnHold)
 #add_subdirectory (PathRebuild)
-add_subdirectory(sfz_src/src)
-add_subdirectory(SFZ_Player)
 
 
 #add_subdirectory (AutoFixedValues)
